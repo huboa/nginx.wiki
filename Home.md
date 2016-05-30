@@ -1,4 +1,4 @@
-Welcome to the nginx wiki!
+# Welcome to the nginx wiki!
 echo "# nginx" >> README.md
 git init
 git add README.md
